@@ -2,20 +2,20 @@ mode = "dark"
 
 accent = "#d8d3bf"
 selection = "#24272e"
-muted = "#717883"
+muted = "#848b96"
 
 background = "#050506"
 dark_background = "#030304"
 darker_background = "#020202"
-lighter_background = "#14161a"
+lighter_background = "#181b20"
 
 foreground = "#c2c6cc"
 dark_foreground = "#7c828c"
 light_foreground = "#a5aab2"
 bright_foreground = "#ebe7d8"
 
-hyprland_active_border = "rgba(d8d3bfee) rgba(717883ee) 45deg"
-hyprland_inactive_border = "#1c1e22"
+hyprland_active_border = "rgba(d8d3bfee) rgba(848b96ee) 45deg"
+hyprland_inactive_border = "#282c34"
 
 red = "#c46363"
 orange = "#c48a5a"

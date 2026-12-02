@@ -21,12 +21,12 @@ hover-cursor-color = "#d8d3bf"
 hover-cursor-fill-alpha = 0.08
 hover-cursor-border = "#d8d3bf"
 hover-cursor-border-width = 1
-hover-cursor-border-alpha = 0.25
+hover-cursor-border-alpha = 0.4
 focus-color = "#d8d3bf"
 focus-fill-alpha = 0.08
 focus-border = "#d8d3bf"
-focus-border-width = 1
-focus-border-alpha = 0.65
+focus-border-width = 2
+focus-border-alpha = 0.85
 selected-color = "#d8d3bf"
 selected-fill-alpha = 0.18
 selected-border = "#d8d3bf"
@@ -40,7 +40,7 @@ scale = 1.0
 scale-with-font = true
 
 [font]
-base-size = 12
+base-size = 13
 
 [popups]
 background = "#050506"
@@ -54,7 +54,7 @@ border-width = 1
 background = "#050506"
 background-alpha = 0.98
 text = "#c2c6cc"
-border = "#1c1e22"
+border = "#282c34"
 border-alpha = 1.0
 
 [notifications]
@@ -112,7 +112,7 @@ background-alpha = 0.95
 text = "#c2c6cc"
 placeholder = "#7c828c"
 text-error = "#c46363"
-border = "#1c1e22"
+border = "#282c34"
 border-active = "#d8d3bf"
 border-error = "#c46363"
 border-alpha = 1.0

@@ -41,13 +41,11 @@ Shadow delivers a deep, distraction-free environment built around pitch-black `#
 
 ## Wallpapers
 
-Shadow includes three high-resolution 4K wallpapers and live video loops:
+Shadow includes three high-resolution 4K (`3840x2160`) wallpapers:
 
 | `shadow-bowed` | `shadow-fall` | `shadow-orchid` |
 | :---: | :---: | :---: |
 | [![Shadow Bowed](backgrounds/shadow-bowed.webp)](backgrounds/shadow-bowed.webp) | [![Shadow Fall](backgrounds/shadow-fall.webp)](backgrounds/shadow-fall.webp) | [![Shadow Orchid](backgrounds/shadow-orchid.webp)](backgrounds/shadow-orchid.webp) |
-
-Each wallpaper is accompanied by seamless ambient looping animations in `backgrounds/` and boot intro transitions in `backgrounds/intros/`.
 
 ---
 

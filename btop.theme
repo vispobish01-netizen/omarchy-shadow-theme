@@ -1,0 +1,70 @@
+# Shadow — Architectural Noir Chiaroscuro btop Theme (Graphite -> Bone Ivory -> Muted Crimson)
+
+theme[main_bg]="#050506"
+theme[main_fg]="#c4c8ce"
+theme[title]="#ebe7d8"
+theme[hi_fg]="#d8d3bf"
+theme[selected_bg]="#23262d"
+theme[selected_fg]="#ebe7d8"
+theme[inactive_fg]="#7d838d"
+theme[graph_text]="#a7acb5"
+theme[meter_bg]="#16191e"
+theme[proc_misc]="#848b96"
+
+# Box outlines — disciplined monochrome-editorial hierarchy
+theme[cpu_box]="#d8d3bf"
+theme[mem_box]="#76a382"
+theme[net_box]="#6e92bd"
+theme[proc_box]="#c46363"
+theme[div_line]="#23262d"
+
+# Temperature graph: Muted Sage -> Warm Ochre -> Terracotta Crimson
+theme[temp_start]="#76a382"
+theme[temp_mid]="#c7a85d"
+theme[temp_end]="#c46363"
+
+# CPU graph: Graphite Slate -> Warm Bone Ivory -> Muted Crimson Peak
+theme[cpu_start]="#5c636e"
+theme[cpu_mid]="#d8d3bf"
+theme[cpu_end]="#c46363"
+
+# Memory / Disk meters
+theme[free_start]="#49505a"
+theme[free_mid]="#848b96"
+theme[free_end]="#d8d3bf"
+
+theme[cached_start]="#4d6785"
+theme[cached_mid]="#6e92bd"
+theme[cached_end]="#8eb0d9"
+
+theme[available_start]="#76a382"
+theme[available_mid]="#c7a85d"
+theme[available_end]="#c48a5a"
+
+theme[used_start]="#a7acb5"
+theme[used_mid]="#c48a5a"
+theme[used_end]="#c46363"
+
+# Network graphs
+theme[download_start]="#536f73"
+theme[download_mid]="#74a5ab"
+theme[download_end]="#d8d3bf"
+
+theme[upload_start]="#7a4545"
+theme[upload_mid]="#c46363"
+theme[upload_end]="#db8080"
+
+# Process gradient
+theme[process_start]="#848b96"
+theme[process_mid]="#d8d3bf"
+theme[process_end]="#c46363"
+
+# Spectrum shades
+theme[gradient_color_0]="#050506"
+theme[gradient_color_1]="#16191e"
+theme[gradient_color_2]="#23262d"
+theme[gradient_color_3]="#5c636e"
+theme[gradient_color_4]="#848b96"
+theme[gradient_color_5]="#a7acb5"
+theme[gradient_color_6]="#d8d3bf"
+theme[gradient_color_7]="#ebe7d8"
